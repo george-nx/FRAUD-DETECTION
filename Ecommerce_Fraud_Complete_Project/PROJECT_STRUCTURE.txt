@@ -1,0 +1,26 @@
+Ecommerce_Fraud_Complete_Project/
+|-- app.py
+|-- fraud_prediction_monitoring_complete.ipynb
+|-- requirements.txt
+|-- README.md
+|-- run_app.bat
+|-- run_app.sh
+|-- data/
+|   |-- creditcard.csv
+|   `-- olist_combined_dataset.csv
+|-- models/
+|   `-- fraud_model.joblib
+|-- outputs/
+|   |-- model_comparison.csv
+|   |-- best_model_summary.json
+|   |-- unseen_sample_predictions.csv
+|   `-- error_analysis.csv
+|-- documentation/
+|   |-- Ecommerce_Fraud_Project_Documentation.docx
+|   |-- Ecommerce_Fraud_Project_Documentation.pdf
+|   `-- Data_Science_Project_Guidelines.pdf
+`-- screenshots/
+    |-- class_distribution.png
+    |-- model_comparison.png
+    |-- confusion_matrix.png
+    `-- roc_curve.png
